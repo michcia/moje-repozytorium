@@ -1,0 +1,15 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\bin\Debug\net8.0\rozgrzewka-git.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\bin\Debug\net8.0\rozgrzewka-git.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\bin\Debug\net8.0\rozgrzewka-git.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\bin\Debug\net8.0\rozgrzewka-git.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\bin\Debug\net8.0\rozgrzewka-git.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.sourcelink.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\refint\rozgrzewka-git.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\rozgrzewka-git.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\super-repo\obj\Debug\net8.0\ref\rozgrzewka-git.dll
