@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\bin\Debug\net10.0\Potegi.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\bin\Debug\net10.0\Potegi.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\bin\Debug\net10.0\Potegi.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\bin\Debug\net10.0\Potegi.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\bin\Debug\net10.0\Potegi.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\refint\Potegi.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\Potegi.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\14_Powtorzenie\zaj\Potegi\obj\Debug\net10.0\ref\Potegi.dll
